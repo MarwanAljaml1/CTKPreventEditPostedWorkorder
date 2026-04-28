@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKPreventEditPostedWorkorder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4946B51E-9E39-4D27-AFD8-17656FB5242E}|CTKPreventEditPostedWorkorder\\CTKPreventEditPostedWorkorder.csproj|c:\\users\\omarehmaide\\source\\repos\\ctkpreventeditpostedworkorder\\ctkpreventeditpostedworkorder\\allowonlypostedtoclosed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4946B51E-9E39-4D27-AFD8-17656FB5242E}|CTKPreventEditPostedWorkorder\\CTKPreventEditPostedWorkorder.csproj|solutionrelative:ctkpreventeditpostedworkorder\\allowonlypostedtoclosed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AllowOnlyPostedToClosed.cs",
+              "DocumentMoniker": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKPreventEditPostedWorkorder\\CTKPreventEditPostedWorkorder\\AllowOnlyPostedToClosed.cs",
+              "RelativeDocumentMoniker": "CTKPreventEditPostedWorkorder\\AllowOnlyPostedToClosed.cs",
+              "ToolTip": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKPreventEditPostedWorkorder\\CTKPreventEditPostedWorkorder\\AllowOnlyPostedToClosed.cs",
+              "RelativeToolTip": "CTKPreventEditPostedWorkorder\\AllowOnlyPostedToClosed.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAEwDMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T01:11:20.423Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
